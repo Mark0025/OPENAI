@@ -7,7 +7,6 @@
 - Business: learning [README About (agent research 2026-11-03, checked by Mark)]
 - Status: inactive since 2023-12 [README About (agent research 2026-11-03, checked by Mark)]
 - This repo allows me to tie directly into openai [GitHub description]
-- The README opens: "Get a todo list ChatGPT plugin up and running in under 5 minutes using Python." [README.md]
 
 ## Where it runs
 - Repo: [Mark0025/OPENAI](https://github.com/Mark0025/OPENAI) [git]
